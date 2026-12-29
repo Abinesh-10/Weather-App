@@ -9,7 +9,7 @@ function App() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  const API_KEY = "2f9eddaa3b55a7f7a0bd48d005a875f4";
+  const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY;
 
   // 🔍 Search Weather
   const getWeather = async () => {
